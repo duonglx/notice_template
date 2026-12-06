@@ -176,8 +176,6 @@ ol li+li{margin-top:4px}
     var l = t && t.getAttribute && t.getAttribute("data-l");
     if (l && T[l]) { set(l); }
   };
-  var n = String(navigator.language || navigator.userLanguage || "").toLowerCase().slice(0, 2);
-  set(n === "ko" || n === "vi" ? n : "en");
   show(nav, true);
 })();
 </script>
